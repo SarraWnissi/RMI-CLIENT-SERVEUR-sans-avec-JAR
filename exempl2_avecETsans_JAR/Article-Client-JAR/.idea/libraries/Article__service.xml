@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="Article- service">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/../Article- service/out/artifacts/Article__service_jar/Article- service.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

@@ -1,0 +1,11 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="Article- service:jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/Article__service_jar</output-path>
+    <root id="archive" name="Article- service.jar">
+      <element id="directory" name="META-INF">
+        <element id="file-copy" path="$PROJECT_DIR$/META-INF/MANIFEST.MF" />
+      </element>
+      <element id="module-output" name="Article- service" />
+    </root>
+  </artifact>
+</component>
